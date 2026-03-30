@@ -50,7 +50,3 @@ To run this project locally, follow these steps:
 
 5. **Build and Run**:
    Open the project in Android Studio and run it on your device or emulator.
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
