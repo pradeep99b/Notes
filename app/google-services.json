@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "402398432435",
+    "project_id": "notes-30113",
+    "storage_bucket": "notes-30113.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402398432435:android:49ec71a5ff1f36b105b4c6",
+        "android_client_info": {
+          "package_name": "com.learner.apps.notes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBHFs_jkHYsrJmzHnyllkWQyBn3oSsxs4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

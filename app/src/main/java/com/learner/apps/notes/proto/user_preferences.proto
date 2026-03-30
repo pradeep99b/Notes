@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "com.learner.apps.notes";
+option java_multiple_files = true;
+
+message UserPreferences {
+    string token = 1;
+}
